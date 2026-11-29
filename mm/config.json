@@ -20,5 +20,7 @@
   "positions": [],
   "reset_paper_ts": "2026-11-23T10:45",
   "live_enabled": false,
-  "live_selftest": false
+  "live_selftest": true,
+  "live_selftest_tag": "t5",
+  "paper_timeout_hours": 96
 }
