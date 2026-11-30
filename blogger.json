@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 18:14:05",
+ "updated": "2026-11-30 18:19:05",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -31,7 +31,7 @@
   "posSide": "short",
   "quoteCcy": "USDT",
   "realizedPnl": "-193.38622047557244",
-  "uTime": "1796029596288"
+  "uTime": "1796033932965"
  },
  "live": {},
  "traders": [
@@ -55,22 +55,22 @@
    "nick": "天才亏钱娃",
    "positions": [
     {
-     "avgPx": "91.1137992351363143",
+     "avgPx": "91.152336412278044",
      "cTime": "1796010779251",
      "instId": "SNDK-USDT-SWAP",
      "instType": "SWAP",
-     "last": "90.65",
+     "last": "91.14",
      "lever": "75",
-     "notionalUsd": "36473.23433424",
+     "notionalUsd": "54896.750872656005",
      "pnl": "-160.50389211557246",
-     "pos": "403.058",
+     "pos": "603.058",
      "posCcy": "SNDK",
      "posId": "3765888382956199938",
      "posSide": "short",
-     "positionIntensity": "8.18",
+     "positionIntensity": "12.91",
      "quoteCcy": "USDT",
-     "upl": "207.0908921155741",
-     "coinQty": 403.058,
+     "upl": "7.43957211557376",
+     "coinQty": 603.058,
      "ctVal": 1.0
     }
    ]
@@ -3387,6 +3387,22 @@
    "fee": -32.88232836,
    "ctype": "partClose",
    "dur": 313,
+   "lever": "75.0"
+  },
+  {
+   "ts": "2026-11-30 18:18:52",
+   "open_ts": "2026-11-30 11:52:59",
+   "nick": "天才亏钱娃",
+   "coin": "SNDK",
+   "side": "空",
+   "qty": 400.0,
+   "total_qty": 603.058,
+   "upl": -193.38622047557243,
+   "avg": 90.91874026971107,
+   "close_avg": 91.32,
+   "fee": -32.88232836,
+   "ctype": "partClose",
+   "dur": 385,
    "lever": "75.0"
   }
  ]
