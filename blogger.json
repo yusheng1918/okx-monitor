@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 17:04:04",
+ "updated": "2026-11-30 17:09:04",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -11,11 +11,11 @@
  ],
  "hist_sample": {
   "cTime": "1796010779251",
-  "closeAmount": "200",
-  "closeAvgPx": "91.2",
+  "closeAmount": "400",
+  "closeAvgPx": "91.32",
   "closeType": "partClose",
   "ctVal": "1",
-  "fee": "-20.06232836",
+  "fee": "-32.88232836",
   "fundingFee": "0",
   "instId": "SNDK-USDT-SWAP",
   "instType": "SWAP",
@@ -23,15 +23,15 @@
   "liquidationStatus": "0",
   "marginCcy": "USDT",
   "mgnMode": "cross",
-  "openAvgPx": "90.7236813042858234",
+  "openAvgPx": "90.9187402697110689",
   "openMaxAmount": "603.058",
-  "pnl": "-95.26373914283532",
-  "pnlRatio": "-0.4766922449774999",
+  "pnl": "-160.50389211557244",
+  "pnlRatio": "-0.3988167481380026",
   "posId": "4144253513039343617",
   "posSide": "short",
   "quoteCcy": "USDT",
-  "realizedPnl": "-115.32606750283532",
-  "uTime": "1796023502878"
+  "realizedPnl": "-193.38622047557244",
+  "uTime": "1796029596288"
  },
  "live": {},
  "traders": [
@@ -55,21 +55,21 @@
    "nick": "天才亏钱娃",
    "positions": [
     {
-     "avgPx": "90.7236813042858234",
+     "avgPx": "91.1137992351363143",
      "cTime": "1796010779251",
      "instId": "SNDK-USDT-SWAP",
      "instType": "SWAP",
-     "last": "91.59",
+     "last": "91.47",
      "lever": "75",
-     "notionalUsd": "36862.2889707576",
-     "pnl": "-95.26373914283532",
+     "notionalUsd": "36842.5276819104",
+     "pnl": "-160.50389211557246",
      "pos": "403.058",
      "posCcy": "SNDK",
      "posId": "3765888382956199938",
      "posSide": "short",
-     "positionIntensity": "9.23",
+     "positionIntensity": "9.00",
      "quoteCcy": "USDT",
-     "upl": "-337.08494085716734",
+     "upl": "-159.69188788443026",
      "coinQty": 403.058,
      "ctVal": 1.0
     }
@@ -3355,6 +3355,38 @@
    "fee": -20.06232836,
    "ctype": "partClose",
    "dur": 212,
+   "lever": "75.0"
+  },
+  {
+   "ts": "2026-11-30 17:05:03",
+   "open_ts": "2026-11-30 11:52:59",
+   "nick": "天才亏钱娃",
+   "coin": "SNDK",
+   "side": "空",
+   "qty": 200.0,
+   "total_qty": 603.058,
+   "upl": -115.32606750283531,
+   "avg": 90.72368130428582,
+   "close_avg": 91.2,
+   "fee": -20.06232836,
+   "ctype": "partClose",
+   "dur": 312,
+   "lever": "75.0"
+  },
+  {
+   "ts": "2026-11-30 17:06:36",
+   "open_ts": "2026-11-30 11:52:59",
+   "nick": "天才亏钱娃",
+   "coin": "SNDK",
+   "side": "空",
+   "qty": 400.0,
+   "total_qty": 603.058,
+   "upl": -193.38622047557243,
+   "avg": 90.91874026971107,
+   "close_avg": 91.32,
+   "fee": -32.88232836,
+   "ctype": "partClose",
+   "dur": 313,
    "lever": "75.0"
   }
  ]
