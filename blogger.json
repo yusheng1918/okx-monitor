@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 20:14:38",
+ "updated": "2026-11-30 20:19:38",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -3327,17 +3327,15 @@
    "nick": "天才亏钱娃",
    "coin": "SNDK",
    "side": "空",
-   "qty": 603.058,
+   "qty": 1003.058,
    "total_qty": 603.058,
-   "upl": -1211.92,
+   "upl": -903.2067091949998,
    "avg": 91.05918281893969,
-   "close_avg": 91.66170012,
-   "fee": -122.77149592,
-   "ctype": "partClose",
+   "close_avg": 91.89002198277667,
+   "fee": -69.826839195,
+   "ctype": "allClose",
    "dur": 421,
-   "lever": "75.0",
-   "closed_qty": 1603.058,
-   "parts": 3
+   "lever": "75.0"
   }
  ]
 }
