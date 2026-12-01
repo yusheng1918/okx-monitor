@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 08:38:51",
+ "updated": "2026-12-01 08:43:51",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -59,17 +59,17 @@
      "cTime": "1796078775674",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1657.01",
+     "last": "1658.4",
      "lever": "100",
-     "notionalUsd": "49646.670816000005",
+     "notionalUsd": "49689.713817",
      "pnl": "0",
      "pos": "300",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "13.41",
+     "positionIntensity": "13.58",
      "quoteCcy": "USDT",
-     "upl": "-46.299999999998825",
+     "upl": "-88.900000000001",
      "coinQty": 30.0,
      "ctVal": 0.1
     }
