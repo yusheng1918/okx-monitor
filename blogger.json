@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 23:39:17",
+ "updated": "2026-12-01 23:44:18",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -10,28 +10,28 @@
   "/api/v5/orbit/public/order-history -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:34\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/orde"
  ],
  "hist_sample": {
-  "cTime": "1796136609569",
-  "closeAmount": "100",
-  "closeAvgPx": "1708.85",
+  "cTime": "1796138625683",
+  "closeAmount": "1000",
+  "closeAvgPx": "843",
   "closeType": "allClose",
-  "ctVal": "0.1",
-  "fee": "-17.11595",
+  "ctVal": "0.01",
+  "fee": "-3.36",
   "fundingFee": "0",
-  "instId": "ETH-USDT-SWAP",
+  "instId": "ZEC-USDT-SWAP",
   "instType": "SWAP",
-  "lever": "100.0",
+  "lever": "75.0",
   "liquidationStatus": "0",
   "marginCcy": "USDT",
   "mgnMode": "cross",
-  "openAvgPx": "1714.34",
-  "openMaxAmount": "100",
-  "pnl": "54.9",
-  "pnlRatio": "0.220399979000665",
-  "posId": "4148475677888212993",
-  "posSide": "short",
+  "openAvgPx": "837",
+  "openMaxAmount": "1000",
+  "pnl": "60",
+  "pnlRatio": "0.5075268817204301",
+  "posId": "4148543327448330241",
+  "posSide": "long",
   "quoteCcy": "USDT",
-  "realizedPnl": "37.78405",
-  "uTime": "1796136795355"
+  "realizedPnl": "56.64",
+  "uTime": "1796139722207"
  },
  "live": {},
  "traders": [
@@ -53,27 +53,7 @@
   {
    "uid": "872913887149293569",
    "nick": "天才亏钱娃",
-   "positions": [
-    {
-     "avgPx": "837",
-     "cTime": "1796138625683",
-     "instId": "ZEC-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "842.88",
-     "lever": "75",
-     "notionalUsd": "8423.043664",
-     "pnl": "0",
-     "pos": "1000",
-     "posCcy": "ZEC",
-     "posId": "3854366474854453248",
-     "posSide": "long",
-     "positionIntensity": "20.16",
-     "quoteCcy": "USDT",
-     "upl": "60.80000000000041",
-     "coinQty": 10.0,
-     "ctVal": 0.01
-    }
-   ]
+   "positions": []
   }
  ],
  "closed": [
@@ -3516,6 +3496,22 @@
    "ctype": "allClose",
    "dur": 3,
    "lever": "100.0"
+  },
+  {
+   "ts": "2026-12-01 23:42:02",
+   "open_ts": "2026-12-01 23:23:45",
+   "nick": "天才亏钱娃",
+   "coin": "ZEC",
+   "side": "多",
+   "qty": 10.0,
+   "total_qty": 10.0,
+   "upl": 56.64,
+   "avg": 837.0,
+   "close_avg": 843.0,
+   "fee": -3.36,
+   "ctype": "allClose",
+   "dur": 18,
+   "lever": "75.0"
   }
  ]
 }
