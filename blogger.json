@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:54:38",
+ "updated": "2026-12-02 18:59:38",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,9 +44,9 @@
      "cTime": "1796204704952",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "40.97",
+     "last": "41.08",
      "lever": "17",
-     "notionalUsd": "20460.418",
+     "notionalUsd": "20505.5693",
      "pnl": "0",
      "pos": "500",
      "posCcy": "SOXL",
@@ -54,7 +54,7 @@
      "posSide": "long",
      "positionIntensity": "0.77",
      "quoteCcy": "USDT",
-     "upl": "-85.00000000000085",
+     "upl": "-39.99999999999915",
      "coinQty": 500.0,
      "ctVal": 1.0
     }
@@ -79,17 +79,17 @@
      "cTime": "1796183737255",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1664.5",
+     "last": "1664.82",
      "lever": "100",
-     "notionalUsd": "33248.986566",
+     "notionalUsd": "33254.979426",
      "pnl": "-44.11666666666666",
      "pos": "200",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "10.36",
+     "positionIntensity": "10.38",
      "quoteCcy": "USDT",
-     "upl": "251.31666666666663",
+     "upl": "245.31666666666752",
      "coinQty": 20.0,
      "ctVal": 0.1
     }
