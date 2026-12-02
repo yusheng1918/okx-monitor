@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 16:09:34",
+ "updated": "2026-12-02 16:14:34",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -59,18 +59,18 @@
      "cTime": "1796183737255",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1687.54",
+     "last": "1686.28",
      "lever": "100",
-     "notionalUsd": "67427.293504",
-     "pnl": "-28.333333333333332",
-     "pos": "400",
+     "notionalUsd": "50528.199804",
+     "pnl": "-124.075",
+     "pos": "300",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "26.33",
+     "positionIntensity": "19.40",
      "quoteCcy": "USDT",
-     "upl": "-425.76666666666824",
-     "coinQty": 40.0,
+     "upl": "-278.52499999999736",
+     "coinQty": 30.0,
      "ctVal": 0.1
     }
    ]
@@ -3662,23 +3662,6 @@
    "lever": "75.0"
   },
   {
-   "ts": "2026-12-02 12:26:02",
-   "open_ts": "2026-12-02 11:55:37",
-   "nick": "天才亏钱娃",
-   "coin": "ETH",
-   "side": "空",
-   "qty": 10.0,
-   "total_qty": 30.0,
-   "upl": -41.69233333333333,
-   "avg": 1669.1666666666667,
-   "close_avg": 1672.0,
-   "fee": -13.359,
-   "ctype": "partClose",
-   "dur": 30,
-   "lever": "100.0",
-   "parts": 2
-  },
-  {
    "ts": "2026-12-02 16:02:16",
    "open_ts": "2026-12-02 14:10:28",
    "nick": "天才铁头娃",
@@ -3693,6 +3676,22 @@
    "ctype": "allClose",
    "dur": 111,
    "lever": "17.0"
+  },
+  {
+   "ts": "2026-12-02 16:11:47",
+   "open_ts": "2026-12-02 11:55:37",
+   "nick": "天才亏钱娃",
+   "coin": "ETH",
+   "side": "空",
+   "qty": 20.0,
+   "total_qty": 40.0,
+   "upl": -156.8069580017481,
+   "avg": 1673.08125,
+   "close_avg": 1679.285,
+   "fee": -33.6181,
+   "ctype": "partClose",
+   "dur": 256,
+   "lever": "100.0"
   }
  ]
 }
