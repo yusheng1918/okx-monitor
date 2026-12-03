@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:43:58",
+ "updated": "2026-12-03 21:48:59",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -24,14 +24,14 @@
   "marginCcy": "USDT",
   "mgnMode": "cross",
   "openAvgPx": "1505.1546827187500005",
-  "openMaxAmount": "400",
+  "openMaxAmount": "500",
   "pnl": "-325.31269124999998",
   "pnlRatio": "-0.6406492433443683",
   "posId": "4153961129822908418",
   "posSide": "short",
   "quoteCcy": "USDT",
   "realizedPnl": "-385.71048343999998",
-  "uTime": "1796305453812"
+  "uTime": "1796305702360"
  },
  "live": {},
  "traders": [
@@ -55,22 +55,22 @@
    "nick": "天才亏钱娃",
    "positions": [
     {
-     "avgPx": "1514.8299023750000004",
+     "avgPx": "1526.9124568250000005",
      "cTime": "1796300088776",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1532.74",
+     "last": "1550.56",
      "lever": "100",
-     "notionalUsd": "45892.48092",
+     "notionalUsd": "77381.18608500001",
      "pnl": "-325.31269125",
-     "pos": "300",
+     "pos": "500",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "25.27",
+     "positionIntensity": "45.47",
      "quoteCcy": "USDT",
-     "upl": "-533.102928749995",
-     "coinQty": 30.0,
+     "upl": "-1175.8771587500066",
+     "coinQty": 50.0,
      "ctVal": 0.1
     },
     {
@@ -78,17 +78,17 @@
      "cTime": "1796275265094",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1532.74",
+     "last": "1550.56",
      "lever": "100",
-     "notionalUsd": "45892.48092",
+     "notionalUsd": "46428.711651000005",
      "pnl": "-1570.3",
      "pos": "300",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "25.27",
+     "positionIntensity": "27.28",
      "quoteCcy": "USDT",
-     "upl": "-1455.0000000000002",
+     "upl": "-920.0999999999954",
      "coinQty": 30.0,
      "ctVal": 0.1
     }
