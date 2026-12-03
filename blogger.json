@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 23:09:00",
+ "updated": "2026-12-03 23:14:00",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -31,7 +31,7 @@
   "posSide": "short",
   "quoteCcy": "USDT",
   "realizedPnl": "-1312.248333509666629",
-  "uTime": "1796310062642"
+  "uTime": "1796310730987"
  },
  "live": {},
  "traders": [
@@ -55,22 +55,22 @@
    "nick": "天才亏钱娃",
    "positions": [
     {
-     "avgPx": "1546.0457554583333338",
+     "avgPx": "1551.3381295486111117",
      "cTime": "1796300088776",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1572.72",
+     "last": "1580.95",
      "lever": "100",
-     "notionalUsd": "78503.74092",
+     "notionalUsd": "94683.863424",
      "pnl": "-1207.2824729166666",
-     "pos": "500",
+     "pos": "600",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "53.86",
+     "positionIntensity": "85.44",
      "quoteCcy": "USDT",
-     "upl": "-1336.7122270833306",
-     "coinQty": 50.0,
+     "upl": "-1762.9122270833388",
+     "coinQty": 60.0,
      "ctVal": 0.1
     },
     {
@@ -78,17 +78,17 @@
      "cTime": "1796275265094",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1572.72",
+     "last": "1580.95",
      "lever": "100",
-     "notionalUsd": "15700.748183999998",
+     "notionalUsd": "15780.643904",
      "pnl": "-1574.3",
      "pos": "100",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "10.77",
+     "positionIntensity": "14.24",
      "quoteCcy": "USDT",
-     "upl": "-83.19999999999936",
+     "upl": "-3.799999999998818",
      "coinQty": 10.0,
      "ctVal": 0.1
     }
@@ -3822,7 +3822,8 @@
    "fee": -104.965860593,
    "ctype": "partClose",
    "dur": 166,
-   "lever": "100.0"
+   "lever": "100.0",
+   "parts": 2
   }
  ]
 }
