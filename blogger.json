@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 20:34:06",
+ "updated": "2026-12-05 20:39:07",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1796473509240",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "42225.1",
+     "last": "42607.1",
      "lever": "66",
-     "notionalUsd": "84347.91791999999",
+     "notionalUsd": "85096.151706",
      "pnl": "0",
      "pos": "200",
      "posCcy": "BTC",
      "posId": "4061195777001852928",
      "posSide": "long",
-     "positionIntensity": "2.28",
+     "positionIntensity": "2.26",
      "quoteCcy": "USDT",
-     "upl": "182.1673099999898",
+     "upl": "926.3673100000015",
      "coinQty": 2.0,
      "ctVal": 0.01
     }
@@ -79,18 +79,18 @@
      "cTime": "1796473275979",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1334.08",
+     "last": "1334.94",
      "lever": "100",
-     "notionalUsd": "33300.31598",
-     "pnl": "0",
-     "pos": "250",
+     "notionalUsd": "20008.2011595",
+     "pnl": "-98.57520800000002",
+     "pos": "150",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "20.66",
+     "positionIntensity": "12.27",
      "quoteCcy": "USDT",
-     "upl": "-239.68801999999982",
-     "coinQty": 25.0,
+     "upl": "-115.76281199999812",
+     "coinQty": 15.0,
      "ctVal": 0.1
     }
    ]
@@ -4223,6 +4223,22 @@
    "fee": -12.308715,
    "ctype": "allClose",
    "dur": 23,
+   "lever": "100.0"
+  },
+  {
+   "ts": "2026-12-05 20:37:55",
+   "open_ts": "2026-12-05 20:21:15",
+   "nick": "天才亏钱娃",
+   "coin": "ETH",
+   "side": "多",
+   "qty": 10.0,
+   "total_qty": 25.0,
+   "upl": -115.84005360900001,
+   "avg": 1343.4275208,
+   "close_avg": 1333.57,
+   "fee": -17.264845609,
+   "ctype": "partClose",
+   "dur": 16,
    "lever": "100.0"
   }
  ]
