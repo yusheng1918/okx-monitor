@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 20:29:06",
+ "updated": "2026-12-05 20:34:06",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -40,22 +40,22 @@
    "nick": "天才铁头娃",
    "positions": [
     {
-     "avgPx": "42222",
+     "avgPx": "42144.1163450000000012",
      "cTime": "1796473509240",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "42144",
+     "last": "42225.1",
      "lever": "66",
-     "notionalUsd": "63121.604766000004",
+     "notionalUsd": "84347.91791999999",
      "pnl": "0",
-     "pos": "150",
+     "pos": "200",
      "posCcy": "BTC",
      "posId": "4061195777001852928",
      "posSide": "long",
-     "positionIntensity": "1.72",
+     "positionIntensity": "2.28",
      "quoteCcy": "USDT",
-     "upl": "-124.79999999999563",
-     "coinQty": 1.5,
+     "upl": "182.1673099999898",
+     "coinQty": 2.0,
      "ctVal": 0.01
     }
    ]
@@ -79,17 +79,17 @@
      "cTime": "1796473275979",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1333.04",
+     "last": "1334.08",
      "lever": "100",
-     "notionalUsd": "33271.10515",
+     "notionalUsd": "33300.31598",
      "pnl": "0",
      "pos": "250",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "21.01",
+     "positionIntensity": "20.66",
      "quoteCcy": "USDT",
-     "upl": "-267.93801999999687",
+     "upl": "-239.68801999999982",
      "coinQty": 25.0,
      "ctVal": 0.1
     }
