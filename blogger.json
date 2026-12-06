@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 16:04:40",
+ "updated": "2026-12-06 16:09:40",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -55,22 +55,22 @@
    "nick": "天才亏钱娃",
    "positions": [
     {
-     "avgPx": "1382.91",
+     "avgPx": "1389.3433333333333337",
      "cTime": "1796534189205",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1410.94",
+     "last": "1399.32",
      "lever": "100",
-     "notionalUsd": "28189.792031999998",
+     "notionalUsd": "41937.31815",
      "pnl": "0",
-     "pos": "200",
+     "pos": "300",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "20.53",
+     "positionIntensity": "37.75",
      "quoteCcy": "USDT",
-     "upl": "563.1999999999971",
-     "coinQty": 20.0,
+     "upl": "303.2000000000039",
+     "coinQty": 30.0,
      "ctVal": 0.1
     }
    ]
