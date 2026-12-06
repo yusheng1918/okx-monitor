@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 00:54:12",
+ "updated": "2026-12-07 00:59:12",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -59,18 +59,18 @@
      "cTime": "1796566431508",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1452.62",
+     "last": "1451.46",
      "lever": "100",
-     "notionalUsd": "50806.939652",
-     "pnl": "2.940000000000002",
-     "pos": "350",
+     "notionalUsd": "36258.059779999996",
+     "pnl": "-65.22857142857143",
+     "pos": "250",
      "posCcy": "ETH",
      "posId": "3648497854443413504",
      "posSide": "short",
-     "positionIntensity": "23.52",
+     "positionIntensity": "16.43",
      "quoteCcy": "USDT",
-     "upl": "-307.53999999999905",
-     "coinQty": 35.0,
+     "upl": "-186.6714285714295",
+     "coinQty": 25.0,
      "ctVal": 0.1
     }
    ]
@@ -4398,23 +4398,6 @@
    "lever": "100.0"
   },
   {
-   "ts": "2026-12-06 23:46:43",
-   "open_ts": "2026-12-06 22:13:51",
-   "nick": "天才亏钱娃",
-   "coin": "ETH",
-   "side": "空",
-   "qty": 10.0,
-   "total_qty": 25.0,
-   "upl": -13.429124999999997,
-   "avg": 1434.484,
-   "close_avg": 1434.19,
-   "fee": -16.369125,
-   "ctype": "partClose",
-   "dur": 92,
-   "lever": "100.0",
-   "parts": 2
-  },
-  {
    "ts": "2026-12-06 23:58:13",
    "open_ts": "2026-12-06 23:32:30",
    "nick": "天才铁头娃",
@@ -4445,6 +4428,22 @@
    "ctype": "allClose",
    "dur": 25,
    "lever": "66.0"
+  },
+  {
+   "ts": "2026-12-07 00:55:21",
+   "open_ts": "2026-12-06 22:13:51",
+   "nick": "天才亏钱娃",
+   "coin": "ETH",
+   "side": "空",
+   "qty": 20.0,
+   "total_qty": 35.0,
+   "upl": -94.44656703170634,
+   "avg": 1439.2285714285715,
+   "close_avg": 1442.49,
+   "fee": -27.541168,
+   "ctype": "partClose",
+   "dur": 161,
+   "lever": "100.0"
   }
  ]
 }
