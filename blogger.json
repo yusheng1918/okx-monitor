@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 11:33:48",
+ "updated": "2026-12-09 11:38:48",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -31,7 +31,7 @@
   "posSide": "long",
   "quoteCcy": "USDT",
   "realizedPnl": "2323.9163256698240306",
-  "uTime": "1796757379369"
+  "uTime": "1796787300762"
  },
  "live": {},
  "traders": [
@@ -44,37 +44,37 @@
      "cTime": "1796774977298",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "30.77",
+     "last": "30.94",
      "lever": "17",
-     "notionalUsd": "30734.4692",
+     "notionalUsd": "30904.0188",
      "pnl": "0",
      "pos": "1000",
      "posCcy": "SOXL",
      "posId": "4104959198423617540",
      "posSide": "long",
-     "positionIntensity": "0.85",
+     "positionIntensity": "0.84",
      "quoteCcy": "USDT",
-     "upl": "-604.9999999999968",
+     "upl": "-434.99999999999875",
      "coinQty": 1000.0,
      "ctVal": 1.0
     },
     {
-     "avgPx": "1427.9289146000000005",
+     "avgPx": "1417.4644573000000007",
      "cTime": "1796737318249",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1406.45",
+     "last": "1412.52",
      "lever": "50",
-     "notionalUsd": "70266.130665",
+     "notionalUsd": "141123.35672",
      "pnl": "2410.66281",
-     "pos": "500",
+     "pos": "1000",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "1.94",
+     "positionIntensity": "3.82",
      "quoteCcy": "USDT",
-     "upl": "-1071.9457300000047",
-     "coinQty": 50.0,
+     "upl": "-504.4457299999977",
+     "coinQty": 100.0,
      "ctVal": 0.1
     }
    ]
@@ -4766,7 +4766,8 @@
    "fee": -76.1720192176,
    "ctype": "partClose",
    "dur": 334,
-   "lever": "50.0"
+   "lever": "50.0",
+   "parts": 2
   }
  ]
 }
