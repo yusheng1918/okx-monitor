@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 15:44:35",
+ "updated": "2026-12-10 15:49:36",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -10,55 +10,35 @@
   "/api/v5/orbit/public/order-history -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:34\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/orde"
  ],
  "hist_sample": {
-  "cTime": "1796774977298",
+  "cTime": "1796869966981",
   "closeAmount": "1000",
-  "closeAvgPx": "32.365",
+  "closeAvgPx": "1483.88",
   "closeType": "allClose",
-  "ctVal": "1",
-  "fee": "-17.8444",
+  "ctVal": "0.1",
+  "fee": "-69.75918",
   "fundingFee": "0",
-  "instId": "SOXL-USDT-SWAP",
+  "instId": "ETH-USDT-SWAP",
   "instType": "SWAP",
-  "lever": "17.0",
+  "lever": "50.0",
   "liquidationStatus": "0",
   "marginCcy": "USDT",
   "mgnMode": "cross",
-  "openAvgPx": "31.3650000000000002",
+  "openAvgPx": "1485.805",
   "openMaxAmount": "1000",
-  "pnl": "999.9999999999998",
-  "pnlRatio": "0.5323336585365853",
-  "posId": "4169895744435859458",
-  "posSide": "long",
+  "pnl": "192.5",
+  "pnlRatio": "0.041304484774247",
+  "posId": "4173083069294784513",
+  "posSide": "short",
   "quoteCcy": "USDT",
-  "realizedPnl": "982.1555999999998",
-  "uTime": "1796819963837"
+  "realizedPnl": "122.74082",
+  "uTime": "1796888793406"
  },
  "live": {},
  "traders": [
   {
    "uid": "872873784163041281",
    "nick": "天才铁头娃",
-   "positions": [
-    {
-     "avgPx": "1485.805",
-     "cTime": "1796869966981",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "1482.83",
-     "lever": "50",
-     "notionalUsd": "148198.446",
-     "pnl": "0",
-     "pos": "1000",
-     "posCcy": "ETH",
-     "posId": "2914114721663885313",
-     "posSide": "short",
-     "positionIntensity": "4.08",
-     "quoteCcy": "USDT",
-     "upl": "300.5000000000109",
-     "coinQty": 100.0,
-     "ctVal": 0.1
-    }
-   ]
+   "positions": []
   },
   {
    "uid": "872898006700732416",
@@ -4764,6 +4744,22 @@
    "ctype": "allClose",
    "dur": 749,
    "lever": "17.0"
+  },
+  {
+   "ts": "2026-12-10 15:46:33",
+   "open_ts": "2026-12-10 10:32:46",
+   "nick": "天才铁头娃",
+   "coin": "ETH",
+   "side": "空",
+   "qty": 100.0,
+   "total_qty": 100.0,
+   "upl": 122.74082,
+   "avg": 1485.805,
+   "close_avg": 1483.88,
+   "fee": -69.75918,
+   "ctype": "allClose",
+   "dur": 313,
+   "lever": "50.0"
   }
  ]
 }
