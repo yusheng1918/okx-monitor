@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 19:39:15",
+ "updated": "2026-12-14 19:44:16",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1797239416194",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1456.54",
+     "last": "1450.99",
      "lever": "50",
-     "notionalUsd": "582152.88784",
+     "notionalUsd": "579884.76",
      "pnl": "0",
      "pos": "4000",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "18.12",
+     "positionIntensity": "19.42",
      "quoteCcy": "USDT",
-     "upl": "-2444.6663400000034",
+     "upl": "-4708.666340000036",
      "coinQty": 400.0,
      "ctVal": 0.1
     }
@@ -73,27 +73,7 @@
   {
    "uid": "872913887149293569",
    "nick": "天才亏钱娃",
-   "positions": [
-    {
-     "avgPx": "1460.74",
-     "cTime": "1797242792564",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "1456.53",
-     "lever": "100",
-     "notionalUsd": "43665.089292",
-     "pnl": "0",
-     "pos": "300",
-     "posCcy": "ETH",
-     "posId": "3648665943759904769",
-     "posSide": "long",
-     "positionIntensity": "14.77",
-     "quoteCcy": "USDT",
-     "upl": "-123.90000000000327",
-     "coinQty": 30.0,
-     "ctVal": 0.1
-    }
-   ]
+   "positions": []
   }
  ],
  "closed": [
@@ -4927,6 +4907,22 @@
    "fee": -2.965113624,
    "ctype": "allClose",
    "dur": 84,
+   "lever": "100.0"
+  },
+  {
+   "ts": "2026-12-14 19:42:43",
+   "open_ts": "2026-12-14 18:06:32",
+   "nick": "天才亏钱娃",
+   "coin": "ETH",
+   "side": "多",
+   "qty": 30.0,
+   "total_qty": 30.0,
+   "upl": -420.0150147615,
+   "avg": 1460.74,
+   "close_avg": 1447.624649,
+   "fee": -26.5544847615,
+   "ctype": "allClose",
+   "dur": 96,
    "lever": "100.0"
   }
  ]
