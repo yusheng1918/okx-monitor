@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 04:54:30",
+ "updated": "2026-12-15 04:59:30",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -31,7 +31,7 @@
   "posSide": "long",
   "quoteCcy": "USDT",
   "realizedPnl": "831.0165101175994",
-  "uTime": "1797266973665"
+  "uTime": "1797281824880"
  },
  "live": {},
  "traders": [
@@ -40,22 +40,22 @@
    "nick": "天才铁头娃",
    "positions": [
     {
-     "avgPx": "1455.1552376285714313",
+     "avgPx": "1452.3883329250000034",
      "cTime": "1797239416194",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1435.93",
+     "last": "1432.98",
      "lever": "50",
-     "notionalUsd": "502130.38557499996",
+     "notionalUsd": "572713.9891199999",
      "pnl": "1085.6668299999994",
-     "pos": "3500",
+     "pos": "4000",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "17.46",
+     "positionIntensity": "20.66",
      "quoteCcy": "USDT",
-     "upl": "-6756.833170000062",
-     "coinQty": 350.0,
+     "upl": "-7771.333169999981",
+     "coinQty": 400.0,
      "ctVal": 0.1
     }
    ]
@@ -79,17 +79,17 @@
      "cTime": "1797253318410",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1435.93",
+     "last": "1432.8",
      "lever": "100",
-     "notionalUsd": "71734.41098",
+     "notionalUsd": "71588.74905",
      "pnl": "0",
      "pos": "500",
      "posCcy": "ETH",
      "posId": "3648665943759904769",
      "posSide": "long",
-     "positionIntensity": "41.99",
+     "positionIntensity": "45.83",
      "quoteCcy": "USDT",
-     "upl": "-947.3999999999934",
+     "upl": "-1093.8999999999965",
      "coinQty": 50.0,
      "ctVal": 0.1
     }
