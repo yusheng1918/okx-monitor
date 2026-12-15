@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 17:38:51",
+ "updated": "2026-12-15 17:43:53",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1797301931973",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "31.5",
+     "last": "31.43",
      "lever": "20",
-     "notionalUsd": "298968.70499999996",
+     "notionalUsd": "298203.4496",
      "pnl": "0",
      "pos": "9500",
      "posCcy": "SOXL",
      "posId": "4104959198423617540",
      "posSide": "long",
-     "positionIntensity": "13.10",
+     "positionIntensity": "13.51",
      "quoteCcy": "USDT",
-     "upl": "1954.9999999999557",
+     "upl": "1194.9999999999718",
      "coinQty": 9500.0,
      "ctVal": 1.0
     }
@@ -73,27 +73,7 @@
   {
    "uid": "872913887149293569",
    "nick": "天才亏钱娃",
-   "positions": [
-    {
-     "avgPx": "31.66",
-     "cTime": "1797326833157",
-     "instId": "SOXL-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "31.5",
-     "lever": "30",
-     "notionalUsd": "12584.0338",
-     "pnl": "0",
-     "pos": "400",
-     "posCcy": "SOXL",
-     "posId": "4115764029469749249",
-     "posSide": "long",
-     "positionIntensity": "22.42",
-     "quoteCcy": "USDT",
-     "upl": "-68.00000000000068",
-     "coinQty": 400.0,
-     "ctVal": 1.0
-    }
-   ]
+   "positions": []
   }
  ],
  "closed": [
@@ -4992,6 +4972,22 @@
    "ctype": "allClose",
    "dur": 397,
    "lever": "100.0"
+  },
+  {
+   "ts": "2026-12-15 17:40:27",
+   "open_ts": "2026-12-15 17:27:13",
+   "nick": "天才亏钱娃",
+   "coin": "SOXL",
+   "side": "多",
+   "qty": 400.0,
+   "total_qty": 400.0,
+   "upl": -119.67464,
+   "avg": 31.66,
+   "close_avg": 31.38,
+   "fee": -7.67464,
+   "ctype": "allClose",
+   "dur": 13,
+   "lever": "30.0"
   }
  ]
 }
