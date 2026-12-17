@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 04:54:35",
+ "updated": "2026-12-18 04:59:37",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -10,55 +10,35 @@
   "/api/v5/orbit/public/order-history -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:34\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/orde"
  ],
  "hist_sample": {
-  "cTime": "1797519275755",
-  "closeAmount": "500",
-  "closeAvgPx": "1475.46",
+  "cTime": "1797518732395",
+  "closeAmount": "6000",
+  "closeAvgPx": "44.9664338833333333",
   "closeType": "allClose",
-  "ctVal": "0.1",
-  "fee": "-53.172239094",
+  "ctVal": "1",
+  "fee": "-173.408364324",
   "fundingFee": "0",
-  "instId": "ETH-USDT-SWAP",
+  "instId": "SOXL-USDT-SWAP",
   "instType": "SWAP",
-  "lever": "50.0",
+  "lever": "20.0",
   "liquidationStatus": "0",
   "marginCcy": "USDT",
   "mgnMode": "cross",
-  "openAvgPx": "1478.5532830000000012",
-  "openMaxAmount": "500",
-  "pnl": "154.66415000000006",
-  "pnlRatio": "0.0686427145189329",
-  "posId": "4194870256398970881",
+  "openAvgPx": "43.5883333333333347",
+  "openMaxAmount": "6000",
+  "pnl": "-8268.6032999999916",
+  "pnlRatio": "-0.6455864844816267",
+  "posId": "4194852024262799361",
   "posSide": "short",
   "quoteCcy": "USDT",
-  "realizedPnl": "101.49191090600006",
-  "uTime": "1797520132591"
+  "realizedPnl": "-8442.0116643239916",
+  "uTime": "1797540912181"
  },
  "live": {},
  "traders": [
   {
    "uid": "872873784163041281",
    "nick": "天才铁头娃",
-   "positions": [
-    {
-     "avgPx": "43.5883333333333347",
-     "cTime": "1797518732395",
-     "instId": "SOXL-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "44.4",
-     "lever": "20",
-     "notionalUsd": "266003.0688",
-     "pnl": "0",
-     "pos": "6000",
-     "posCcy": "SOXL",
-     "posId": "4109670251011182592",
-     "posSide": "short",
-     "positionIntensity": "14.48",
-     "quoteCcy": "USDT",
-     "upl": "-4750.000000000028",
-     "coinQty": 6000.0,
-     "ctVal": 1.0
-    }
-   ]
+   "positions": []
   },
   {
    "uid": "872898006700732416",
@@ -6732,6 +6712,22 @@
    "ctype": "allClose",
    "dur": 14,
    "lever": "50.0"
+  },
+  {
+   "ts": "2026-12-18 04:55:12",
+   "open_ts": "2026-12-17 22:45:32",
+   "nick": "天才铁头娃",
+   "coin": "SOXL",
+   "side": "空",
+   "qty": 6000.0,
+   "total_qty": 6000.0,
+   "upl": -8442.01166432399,
+   "avg": 43.58833333333333,
+   "close_avg": 44.96643388333333,
+   "fee": -173.408364324,
+   "ctype": "allClose",
+   "dur": 369,
+   "lever": "20.0"
   }
  ]
 }
