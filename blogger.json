@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 15:59:13",
+ "updated": "2026-12-17 16:04:14",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -10,55 +10,35 @@
   "/api/v5/orbit/public/order-history -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:34\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/orde"
  ],
  "hist_sample": {
-  "cTime": "1797487123162",
+  "cTime": "1797489349205",
   "closeAmount": "300",
   "closeAvgPx": "45000",
   "closeType": "allClose",
   "ctVal": "0.01",
-  "fee": "-40.5396",
-  "fundingFee": "0",
+  "fee": "-40.5549",
+  "fundingFee": "8.2927493658454952",
   "instId": "BTC-USDT-SWAP",
   "instType": "SWAP",
   "lever": "66.0",
   "liquidationStatus": "0",
   "marginCcy": "USDT",
   "mgnMode": "cross",
-  "openAvgPx": "45088",
+  "openAvgPx": "45122",
   "openMaxAmount": "300",
-  "pnl": "264",
-  "pnlRatio": "0.1090340844570617",
-  "posId": "4193791394403528707",
+  "pnl": "366",
+  "pnlRatio": "0.162719575507482",
+  "posId": "4193866088012001281",
   "posSide": "short",
   "quoteCcy": "USDT",
-  "realizedPnl": "223.4604",
-  "uTime": "1797488979201"
+  "realizedPnl": "333.7378493658454952",
+  "uTime": "1797494623274"
  },
  "live": {},
  "traders": [
   {
    "uid": "872873784163041281",
    "nick": "天才铁头娃",
-   "positions": [
-    {
-     "avgPx": "45122",
-     "cTime": "1797489349205",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "45219.8",
-     "lever": "66",
-     "notionalUsd": "135495.867813",
-     "pnl": "0",
-     "pos": "300",
-     "posCcy": "BTC",
-     "posId": "3947184650560147458",
-     "posSide": "short",
-     "positionIntensity": "6.34",
-     "quoteCcy": "USDT",
-     "upl": "-291.29999999999563",
-     "coinQty": 3.0,
-     "ctVal": 0.01
-    }
-   ]
+   "positions": []
   },
   {
    "uid": "872898006700732416",
@@ -6651,6 +6631,22 @@
    "fee": -40.5396,
    "ctype": "allClose",
    "dur": 30,
+   "lever": "66.0"
+  },
+  {
+   "ts": "2026-12-17 16:03:43",
+   "open_ts": "2026-12-17 14:35:49",
+   "nick": "天才铁头娃",
+   "coin": "BTC",
+   "side": "空",
+   "qty": 3.0,
+   "total_qty": 3.0,
+   "upl": 333.7378493658455,
+   "avg": 45122.0,
+   "close_avg": 45000.0,
+   "fee": -40.5549,
+   "ctype": "allClose",
+   "dur": 87,
    "lever": "66.0"
   }
  ]
