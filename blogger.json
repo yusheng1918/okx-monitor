@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:04:24",
+ "updated": "2026-12-19 11:09:25",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1797616141505",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "45.06",
+     "last": "45.1",
      "lever": "20",
-     "notionalUsd": "125994.71584",
+     "notionalUsd": "126133.32312",
      "pnl": "0",
      "pos": "2800",
      "posCcy": "SOXL",
      "posId": "4109670251011182592",
      "posSide": "short",
-     "positionIntensity": "19.86",
+     "positionIntensity": "20.60",
      "quoteCcy": "USDT",
-     "upl": "-35.99999999998147",
+     "upl": "-175.9999999999934",
      "coinQty": 2800.0,
      "ctVal": 1.0
     }
