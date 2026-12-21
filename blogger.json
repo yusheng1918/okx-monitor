@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 20:59:02",
+ "updated": "2026-12-21 21:04:02",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -11,11 +11,11 @@
  ],
  "hist_sample": {
   "cTime": "1797772313290",
-  "closeAmount": "1609.77",
-  "closeAvgPx": "1507.4561956055834063",
+  "closeAmount": "1900",
+  "closeAvgPx": "1504.4842105263157895",
   "closeType": "partClose",
   "ctVal": "0.1",
-  "fee": "-185.1147249873",
+  "fee": "-191.5926585873",
   "fundingFee": "17.1992575357067148",
   "instId": "ETH-USDT-SWAP",
   "instType": "SWAP",
@@ -25,13 +25,13 @@
   "mgnMode": "cross",
   "openAvgPx": "1569.3655172413793117",
   "openMaxAmount": "2900",
-  "pnl": "9965.9768689655174636",
-  "pnlRatio": "3.8783966347238865",
+  "pnl": "12327.448275862069218",
+  "pnlRatio": "4.0757520161372832",
   "posId": "4203360787160576002",
   "posSide": "short",
   "quoteCcy": "USDT",
-  "realizedPnl": "9798.0614015139241784",
-  "uTime": "1797857779315"
+  "realizedPnl": "12153.0548748104759328",
+  "uTime": "1797857965310"
  },
  "live": {},
  "traders": [
@@ -44,18 +44,18 @@
      "cTime": "1797772313290",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1488.43",
+     "last": "1489.54",
      "lever": "100",
-     "notionalUsd": "191845.11160941148",
-     "pnl": "9965.976868965517",
-     "pos": "1290.23",
+     "notionalUsd": "148816.035",
+     "pnl": "12327.448275862069",
+     "pos": "1000",
      "posCcy": "ETH",
      "posId": "2914114721663885313",
      "posSide": "short",
-     "positionIntensity": "5.26",
+     "positionIntensity": "4.07",
      "quoteCcy": "USDT",
-     "upl": "10452.865081034506",
-     "coinQty": 129.023,
+     "upl": "7971.551724137931",
+     "coinQty": 100.0,
      "ctVal": 0.1
     }
    ]
@@ -6910,19 +6910,19 @@
    "lever": "20.0"
   },
   {
-   "ts": "2026-12-21 20:56:19",
+   "ts": "2026-12-21 20:59:25",
    "open_ts": "2026-12-20 21:11:53",
    "nick": "天才铁头娃",
    "coin": "ETH",
    "side": "空",
-   "qty": 160.977,
+   "qty": 190.0,
    "total_qty": 290.0,
-   "upl": 9798.061401513924,
+   "upl": 12153.054874810476,
    "avg": 1569.3655172413794,
-   "close_avg": 1507.4561956055834,
-   "fee": -185.1147249873,
+   "close_avg": 1504.4842105263158,
+   "fee": -191.5926585873,
    "ctype": "partClose",
-   "dur": 1424,
+   "dur": 1427,
    "lever": "100.0"
   }
  ]
