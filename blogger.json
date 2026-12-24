@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 04:59:26",
+ "updated": "2026-12-25 05:04:26",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -49,18 +49,18 @@
      "cTime": "1798101534745",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "48543.8",
+     "last": "48540.4",
      "lever": "50",
-     "notionalUsd": "4366058.49828",
-     "pnl": "-23029.287174999998",
-     "pos": "9000",
+     "notionalUsd": "2425458.1404",
+     "pnl": "-37714.62732833333",
+     "pos": "5000",
      "posCcy": "BTC",
      "posId": "4199088806266630145",
      "posSide": "short",
-     "positionIntensity": "5.81",
+     "positionIntensity": "3.22",
      "quoteCcy": "USDT",
-     "upl": "-33355.7934150003",
-     "coinQty": 90.0,
+     "upl": "-18400.99634166654",
+     "coinQty": 50.0,
      "ctVal": 0.01
     }
    ]
@@ -7150,20 +7150,22 @@
    "lever": "30.0"
   },
   {
-   "ts": "2026-12-25 04:55:32",
+   "ts": "2026-12-25 05:03:56",
    "open_ts": "2026-12-24 16:38:54",
    "nick": "十一的八字",
    "coin": "BTC",
    "side": "空",
-   "qty": 90.0,
+   "qty": 180.0,
    "total_qty": 180.0,
-   "upl": -25789.336788940396,
+   "upl": -104104.88,
    "avg": 48173.180073166666,
-   "close_avg": 48429.06104177778,
-   "fee": -3648.3406139404,
+   "close_avg": 48452.88261722,
+   "fee": -11896.43609838,
    "ctype": "partClose",
-   "dur": 736,
-   "lever": "50.0"
+   "dur": 745,
+   "lever": "50.0",
+   "closed_qty": 310.0,
+   "parts": 2
   }
  ]
 }
