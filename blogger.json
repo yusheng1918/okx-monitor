@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 04:44:25",
+ "updated": "2026-12-25 04:49:26",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -45,40 +45,21 @@
    "nick": "十一的八字",
    "positions": [
     {
-     "avgPx": "1566.0044532000000182",
-     "cTime": "1798102029872",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "1542.31",
-     "lever": "30",
-     "notionalUsd": "4623590.1177",
-     "pnl": "0",
-     "pos": "30000",
-     "posCcy": "ETH",
-     "posId": "3859380224690442240",
-     "posSide": "short",
-     "positionIntensity": "6.01",
-     "quoteCcy": "USDT",
-     "upl": "71323.35959999978",
-     "coinQty": 3000.0,
-     "ctVal": 0.1
-    },
-    {
      "avgPx": "48173.180073166666708",
      "cTime": "1798101534745",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "48406.1",
+     "last": "48359.8",
      "lever": "50",
-     "notionalUsd": "8706882.4776",
+     "notionalUsd": "8698679.97696",
      "pnl": "0",
      "pos": "18000",
      "posCcy": "BTC",
      "posId": "4199088806266630145",
      "posSide": "short",
-     "positionIntensity": "11.32",
+     "positionIntensity": "11.16",
      "quoteCcy": "USDT",
-     "upl": "-41547.58683000007",
+     "upl": "-33339.586830000335",
      "coinQty": 180.0,
      "ctVal": 0.01
     }
@@ -258,19 +239,19 @@
   },
   {
    "ts": "2026-08-31 08:16:25",
-   "open_ts": "2026-08-31 00:27:03",
+   "open_ts": "2026-08-21 07:34:17",
    "nick": "十一的八字",
    "coin": "BTC",
    "side": "空",
-   "qty": 50.0,
-   "total_qty": 50.0,
-   "upl": 57786.90947394553,
-   "avg": 79026.4203176,
-   "close_avg": 77843.6246234,
-   "fee": -1603.9135400721,
+   "qty": 100.0,
+   "total_qty": 100.0,
+   "upl": -327330.91809200356,
+   "avg": 74232.5312205,
+   "close_avg": 77609.835943,
+   "fee": -3642.616444635,
    "ctype": "allClose",
-   "dur": 469,
-   "lever": "50.0"
+   "dur": 14442,
+   "lever": "20.0"
   },
   {
    "ts": "2026-08-31 13:16:15",
@@ -7151,6 +7132,22 @@
    "ctype": "allClose",
    "dur": 1541,
    "lever": "50.0"
+  },
+  {
+   "ts": "2026-12-25 04:45:13",
+   "open_ts": "2026-12-24 16:47:09",
+   "nick": "十一的八字",
+   "coin": "ETH",
+   "side": "空",
+   "qty": 3000.0,
+   "total_qty": 3000.0,
+   "upl": 67562.38643978184,
+   "avg": 1566.0044532,
+   "close_avg": 1542.73040266,
+   "fee": -2611.3372789224,
+   "ctype": "allClose",
+   "dur": 718,
+   "lever": "30.0"
   }
  ]
 }
