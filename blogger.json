@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 13:14:45",
+ "updated": "2026-12-26 13:19:46",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1798258866510",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1557.66",
+     "last": "1558.45",
      "lever": "50",
-     "notionalUsd": "155639.3888",
+     "notionalUsd": "155717.3264",
      "pnl": "0",
      "pos": "1000",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "3.82",
+     "positionIntensity": "3.83",
      "quoteCcy": "USDT",
-     "upl": "564.00000000001",
+     "upl": "642.0000000000074",
      "coinQty": 100.0,
      "ctVal": 0.1
     }
@@ -65,22 +65,22 @@
    "nick": "十一的八字",
    "positions": [
     {
-     "avgPx": "49137.1900365833333581",
+     "avgPx": "48942.9022355531724664",
      "cTime": "1798101534745",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "48939.2",
+     "last": "48954.9",
      "lever": "50",
-     "notionalUsd": "48352.66449792",
+     "notionalUsd": "2493950.891800064",
      "pnl": "-28612.42213817359",
-     "pos": "98.88",
+     "pos": "5098.88",
      "posCcy": "BTC",
      "posId": "4199088806266630145",
      "posSide": "short",
-     "positionIntensity": "0.11",
+     "positionIntensity": "5.87",
      "quoteCcy": "USDT",
-     "upl": "195.47590817360197",
-     "coinQty": 0.9888,
+     "upl": "-407.79641182656854",
+     "coinQty": 50.988800000000005,
      "ctVal": 0.01
     }
    ]
@@ -7215,7 +7215,8 @@
    "fee": -5802.1865105916,
    "ctype": "partClose",
    "dur": 2666,
-   "lever": "50.0"
+   "lever": "50.0",
+   "parts": 2
   }
  ]
 }
