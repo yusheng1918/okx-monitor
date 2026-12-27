@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 02:29:04",
+ "updated": "2026-12-28 02:34:04",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -40,22 +40,22 @@
    "nick": "天才铁头娃",
    "positions": [
     {
-     "avgPx": "1596.55",
+     "avgPx": "1599.8966666666666671",
      "cTime": "1798382505255",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1606.13",
+     "last": "1606.85",
      "lever": "50",
-     "notionalUsd": "160502.14046",
+     "notionalUsd": "240854.54773499997",
      "pnl": "0",
-     "pos": "1000",
+     "pos": "1500",
      "posCcy": "ETH",
      "posId": "2914114721663885313",
      "posSide": "short",
-     "positionIntensity": "3.88",
+     "positionIntensity": "5.83",
      "quoteCcy": "USDT",
-     "upl": "-966.0000000000082",
-     "coinQty": 100.0,
+     "upl": "-1045.9999999999695",
+     "coinQty": 150.0,
      "ctVal": 0.1
     }
    ]
@@ -65,22 +65,22 @@
    "nick": "十一的八字",
    "positions": [
     {
-     "avgPx": "1594.4351888250000254",
+     "avgPx": "1597.2684621612500289",
      "cTime": "1798272970022",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1606.13",
+     "last": "1606.85",
      "lever": "30",
-     "notionalUsd": "4815064.2138",
+     "notionalUsd": "6422787.9396",
      "pnl": "-39960.03898499998",
-     "pos": "30000",
+     "pos": "40000",
      "posCcy": "ETH",
      "posId": "3859380224690442240",
      "posSide": "short",
-     "positionIntensity": "8.30",
+     "positionIntensity": "11.10",
      "quoteCcy": "USDT",
-     "upl": "-35324.433524999906",
-     "coinQty": 3000.0,
+     "upl": "-38406.151354999565",
+     "coinQty": 4000.0,
      "ctVal": 0.1
     },
     {
@@ -88,17 +88,17 @@
      "cTime": "1798101534745",
      "instId": "BTC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "50180",
+     "last": "50183.8",
      "lever": "50",
-     "notionalUsd": "9576764.128185498",
+     "notionalUsd": "9577241.665503668",
      "pnl": "-28612.42213817359",
      "pos": "19098.88",
      "posCcy": "BTC",
      "posId": "4199088806266630145",
      "posSide": "short",
-     "positionIntensity": "16.50",
+     "positionIntensity": "16.55",
      "quoteCcy": "USDT",
-     "upl": "-109417.71445182522",
+     "upl": "-109799.69205182522",
      "coinQty": 190.98880000000003,
      "ctVal": 0.01
     }
