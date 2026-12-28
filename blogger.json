@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:34:48",
+ "updated": "2026-12-28 22:39:49",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -31,7 +31,7 @@
   "posSide": "long",
   "quoteCcy": "USDT",
   "realizedPnl": "-175.132130041060929",
-  "uTime": "1798465262538"
+  "uTime": "1798468627946"
  },
  "live": {},
  "traders": [
@@ -40,22 +40,22 @@
    "nick": "天才铁头娃",
    "positions": [
     {
-     "avgPx": "1548.1077054666666716",
+     "avgPx": "1546.2051461714285771",
      "cTime": "1798422337420",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1541.74",
+     "last": "1534.98",
      "lever": "50",
-     "notionalUsd": "462054.333",
+     "notionalUsd": "536619.457325",
      "pnl": "137.50977999999927",
-     "pos": "3000",
+     "pos": "3500",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "10.89",
+     "positionIntensity": "13.38",
      "quoteCcy": "USDT",
-     "upl": "-1892.3116400000026",
-     "coinQty": 300.0,
+     "upl": "-3988.3011600000373",
+     "coinQty": 350.0,
      "ctVal": 0.1
     }
    ]
@@ -65,13 +65,32 @@
    "nick": "十一的八字",
    "positions": [
     {
+     "avgPx": "37.3298701500000048",
+     "cTime": "1798468498223",
+     "instId": "SOXL-USDT-SWAP",
+     "instType": "SWAP",
+     "last": "36.82",
+     "lever": "5",
+     "notionalUsd": "367613.6",
+     "pnl": "0",
+     "pos": "10000",
+     "posCcy": "SOXL",
+     "posId": "4226720877159870465",
+     "posSide": "long",
+     "positionIntensity": "0.33",
+     "quoteCcy": "USDT",
+     "upl": "-5298.701500000078",
+     "coinQty": 10000.0,
+     "ctVal": 1.0
+    },
+    {
      "avgPx": "724.327944200000005",
      "cTime": "1798465732934",
      "instId": "MU-USDT-SWAP",
      "instType": "SWAP",
-     "last": "737.34",
+     "last": "735.13",
      "lever": "10",
-     "notionalUsd": "736226.15",
+     "notionalUsd": "734208.271",
      "pnl": "0",
      "pos": "1000",
      "posCcy": "MU",
@@ -79,7 +98,7 @@
      "posSide": "long",
      "positionIntensity": "0.66",
      "quoteCcy": "USDT",
-     "upl": "12672.055799999953",
+     "upl": "10652.055799999971",
      "coinQty": 1000.0,
      "ctVal": 1.0
     }
@@ -8895,7 +8914,8 @@
    "fee": -281.6195901426,
    "ctype": "partClose",
    "dur": 715,
-   "lever": "50.0"
+   "lever": "50.0",
+   "parts": 2
   }
  ]
 }
