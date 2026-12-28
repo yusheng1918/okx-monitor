@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 00:54:55",
+ "updated": "2026-12-29 00:59:55",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1798422337420",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1541.29",
+     "last": "1546.39",
      "lever": "50",
-     "notionalUsd": "461913.99519000005",
+     "notionalUsd": "463520.37111000007",
      "pnl": "275.9595114285704",
      "pos": "3000",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "10.69",
+     "positionIntensity": "10.56",
      "quoteCcy": "USDT",
-     "upl": "-1480.5438514285925",
+     "upl": "127.45614857144575",
      "coinQty": 300.0,
      "ctVal": 0.1
     }
@@ -69,9 +69,9 @@
      "cTime": "1798468851159",
      "instId": "ANTHROPIC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "155.13",
+     "last": "155.35",
      "lever": "8",
-     "notionalUsd": "1549932.985",
+     "notionalUsd": "1551631.2680000002",
      "pnl": "0",
      "pos": "10000",
      "posCcy": "ANTHROPIC",
@@ -79,7 +79,7 @@
      "posSide": "short",
      "positionIntensity": "1.41",
      "quoteCcy": "USDT",
-     "upl": "-18907.96289000008",
+     "upl": "-20607.96288999995",
      "coinQty": 10000.0,
      "ctVal": 1.0
     }
