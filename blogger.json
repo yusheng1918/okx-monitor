@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 23:04:50",
+ "updated": "2026-12-28 23:09:50",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,17 +44,17 @@
      "cTime": "1798422337420",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1542.38",
+     "last": "1536.96",
      "lever": "50",
-     "notionalUsd": "539165.15023",
+     "notionalUsd": "537363.09277",
      "pnl": "137.50977999999927",
      "pos": "3500",
      "posCcy": "ETH",
      "posId": "2370174437711618048",
      "posSide": "long",
-     "positionIntensity": "12.68",
+     "positionIntensity": "13.11",
      "quoteCcy": "USDT",
-     "upl": "-1391.3011600000118",
+     "upl": "-3200.8011600000377",
      "coinQty": 350.0,
      "ctVal": 0.1
     }
@@ -69,37 +69,18 @@
      "cTime": "1798468851159",
      "instId": "ANTHROPIC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "156.14",
+     "last": "157.11",
      "lever": "8",
-     "notionalUsd": "1559036.2960000003",
+     "notionalUsd": "1569524.431",
      "pnl": "0",
      "pos": "10000",
      "posCcy": "ANTHROPIC",
      "posId": "4226732719726882818",
      "posSide": "short",
-     "positionIntensity": "1.42",
+     "positionIntensity": "1.44",
      "quoteCcy": "USDT",
-     "upl": "-28207.962890000148",
+     "upl": "-38707.96288999997",
      "coinQty": 10000.0,
-     "ctVal": 1.0
-    },
-    {
-     "avgPx": "724.327944200000005",
-     "cTime": "1798465732934",
-     "instId": "MU-USDT-SWAP",
-     "instType": "SWAP",
-     "last": "744.84",
-     "lever": "10",
-     "notionalUsd": "743948.3873000001",
-     "pnl": "0",
-     "pos": "1000",
-     "posCcy": "MU",
-     "posId": "4226628089458159617",
-     "posSide": "long",
-     "positionIntensity": "0.68",
-     "quoteCcy": "USDT",
-     "upl": "20462.055799999915",
-     "coinQty": 1000.0,
      "ctVal": 1.0
     }
    ]
@@ -8932,6 +8913,22 @@
    "ctype": "allClose",
    "dur": 23,
    "lever": "5.0"
+  },
+  {
+   "ts": "2026-12-28 23:07:39",
+   "open_ts": "2026-12-28 21:48:52",
+   "nick": "十一的八字",
+   "coin": "MU",
+   "side": "多",
+   "qty": 1000.0,
+   "total_qty": 1000.0,
+   "upl": 17313.010528123996,
+   "avg": 724.3279442,
+   "close_avg": 741.9372123,
+   "fee": -296.257571876,
+   "ctype": "allClose",
+   "dur": 78,
+   "lever": "10.0"
   }
  ]
 }
