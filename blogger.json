@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 10:54:22",
+ "updated": "2026-12-29 10:59:23",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,9 +44,9 @@
      "cTime": "1798422337420",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1571.45",
+     "last": "1572.87",
      "lever": "50",
-     "notionalUsd": "313915.4352",
+     "notionalUsd": "314211.09184",
      "pnl": "2255.4448942857125",
      "pos": "2000",
      "posCcy": "ETH",
@@ -54,7 +54,7 @@
      "posSide": "long",
      "positionIntensity": "6.10",
      "quoteCcy": "USDT",
-     "upl": "5038.9707657142935",
+     "upl": "5334.970765714297",
      "coinQty": 200.0,
      "ctVal": 0.1
     }
@@ -69,9 +69,9 @@
      "cTime": "1798500662283",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1571.45",
+     "last": "1572.87",
      "lever": "20",
-     "notionalUsd": "1569577.176",
+     "notionalUsd": "1571055.4592",
      "pnl": "0",
      "pos": "10000",
      "posCcy": "ETH",
@@ -79,7 +79,7 @@
      "posSide": "short",
      "positionIntensity": "1.42",
      "quoteCcy": "USDT",
-     "upl": "2599.999999999909",
+     "upl": "1119.9999999998909",
      "coinQty": 1000.0,
      "ctVal": 0.1
     },
@@ -88,9 +88,9 @@
      "cTime": "1798468851159",
      "instId": "ANTHROPIC-USDT-SWAP",
      "instType": "SWAP",
-     "last": "154.99",
+     "last": "154.92",
      "lever": "8",
-     "notionalUsd": "1548301.8839999998",
+     "notionalUsd": "1547303.044",
      "pnl": "0",
      "pos": "10000",
      "posCcy": "ANTHROPIC",
@@ -98,7 +98,7 @@
      "posSide": "short",
      "positionIntensity": "1.40",
      "quoteCcy": "USDT",
-     "upl": "-17507.96288999993",
+     "upl": "-16507.962889999988",
      "coinQty": 10000.0,
      "ctVal": 1.0
     }
