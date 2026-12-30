@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 17:59:47",
+ "updated": "2026-12-30 18:04:47",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -44,9 +44,9 @@
      "cTime": "1798422337420",
      "instId": "ETH-USDT-SWAP",
      "instType": "SWAP",
-     "last": "1573.46",
+     "last": "1573.29",
      "lever": "50",
-     "notionalUsd": "471604.99908",
+     "notionalUsd": "471557.04372",
      "pnl": "2255.4448942857125",
      "pos": "3000",
      "posCcy": "ETH",
@@ -54,7 +54,7 @@
      "posSide": "long",
      "positionIntensity": "7.12",
      "quoteCcy": "USDT",
-     "upl": "9469.970765714264",
+     "upl": "9421.97076571424",
      "coinQty": 300.0,
      "ctVal": 0.1
     }
@@ -69,9 +69,9 @@
      "cTime": "1798576418894",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "37.88",
+     "last": "37.79",
      "lever": "10",
-     "notionalUsd": "908034.7416",
+     "notionalUsd": "906116.5272",
      "pnl": "0",
      "pos": "24000",
      "posCcy": "SOXL",
@@ -79,7 +79,7 @@
      "posSide": "long",
      "positionIntensity": "0.75",
      "quoteCcy": "USDT",
-     "upl": "13099.999999999682",
+     "upl": "11179.999999999724",
      "coinQty": 24000.0,
      "ctVal": 1.0
     },
@@ -88,9 +88,9 @@
      "cTime": "1798575920466",
      "instId": "MU-USDT-SWAP",
      "instType": "SWAP",
-     "last": "716.34",
+     "last": "715.69",
      "lever": "10",
-     "notionalUsd": "894579.766375",
+     "notionalUsd": "893842.95225",
      "pnl": "0",
      "pos": "1250",
      "posCcy": "MU",
@@ -98,7 +98,7 @@
      "posSide": "long",
      "positionIntensity": "0.74",
      "quoteCcy": "USDT",
-     "upl": "2857.0281000000364",
+     "upl": "2119.528099999997",
      "coinQty": 1250.0,
      "ctVal": 1.0
     }
