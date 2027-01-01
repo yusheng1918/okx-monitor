@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 07:14:37",
+ "updated": "2027-01-02 07:19:37",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -49,18 +49,18 @@
      "cTime": "1798576418894",
      "instId": "SOXL-USDT-SWAP",
      "instType": "SWAP",
-     "last": "32.6",
+     "last": "32.45",
      "lever": "10",
-     "notionalUsd": "480741.198444",
-     "pnl": "-30692.71530000012",
-     "pos": "14760",
+     "notionalUsd": "283909.51512",
+     "pnl": "-57417.750333333504",
+     "pos": "8760",
      "posCcy": "SOXL",
      "posId": "4226720877159870465",
      "posSide": "long",
-     "positionIntensity": "1.55",
+     "positionIntensity": "0.92",
      "quoteCcy": "USDT",
-     "upl": "-64072.750000000175",
-     "coinQty": 14760.0,
+     "upl": "-39428.51666666674",
+     "coinQty": 8760.0,
      "ctVal": 1.0
     }
    ]
@@ -9006,22 +9006,6 @@
    "lever": "30.0"
   },
   {
-   "ts": "2026-12-31 23:19:01",
-   "open_ts": "2026-12-30 04:33:38",
-   "nick": "十一的八字",
-   "coin": "SOXL",
-   "side": "多",
-   "qty": 13240.0,
-   "total_qty": 24000.0,
-   "upl": -31847.715382231134,
-   "avg": 37.06371978851965,
-   "close_avg": 34.745538874622355,
-   "fee": -403.8093202,
-   "ctype": "partClose",
-   "dur": 2565,
-   "lever": "10.0"
-  },
-  {
    "ts": "2026-12-31 23:23:05",
    "open_ts": "2026-12-31 13:11:46",
    "nick": "十一的八字",
@@ -9100,6 +9084,22 @@
    "ctype": "allClose",
    "dur": 7017,
    "lever": "50.0"
+  },
+  {
+   "ts": "2027-01-02 07:16:05",
+   "open_ts": "2026-12-30 04:33:38",
+   "nick": "十一的八字",
+   "coin": "SOXL",
+   "side": "多",
+   "qty": 19240.0,
+   "total_qty": 24000.0,
+   "upl": -58893.14236045457,
+   "avg": 37.02855942480944,
+   "close_avg": 34.04426886694387,
+   "fee": -456.454135741,
+   "ctype": "partClose",
+   "dur": 4482,
+   "lever": "10.0"
   }
  ]
 }
