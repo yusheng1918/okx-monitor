@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 08:14:42",
+ "updated": "2027-01-02 08:19:41",
  "probe": [
   "/api/v5/orbit/public/position-history -> HTTP 401 {\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}",
   "/api/v5/orbit/public/position-his -> HTTP 404 {\"code\":404,\"data\":{\"timestamp\":\"2026-11-26 16:11:33\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v5/orbit/public/posi",
@@ -9071,17 +9071,15 @@
    "nick": "十一的八字",
    "coin": "SOXL",
    "side": "多",
-   "qty": 24000.0,
+   "qty": 28000.0,
    "total_qty": 24000.0,
-   "upl": -160982.39,
+   "upl": -102089.24706093076,
    "avg": 37.00428571428572,
-   "close_avg": 33.66518768,
-   "fee": -988.59467148,
-   "ctype": "partClose",
+   "close_avg": 33.40470475,
+   "fee": -532.140535741,
+   "ctype": "allClose",
    "dur": 4540,
-   "lever": "10.0",
-   "closed_qty": 47240.0,
-   "parts": 2
+   "lever": "10.0"
   }
  ]
 }
